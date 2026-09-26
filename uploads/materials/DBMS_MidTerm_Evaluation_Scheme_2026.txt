@@ -1,0 +1,15 @@
+Siddaganga Institute of Technology - Department of CSE
+Scheme of Evaluation: DBMS Mid-Term Examination (18CS53)
+
+Question 1: Explain the OSI Model layers and their primary functions. [10 Marks]
+- Definition and 7-layer architecture diagram: 2 Marks
+- Upper Layers (Application, Presentation, Session) functions: 3 Marks
+- Lower Layers (Transport, Network, Data Link, Physical) functions & PDUs: 4 Marks
+- Protocol examples per layer: 1 Mark
+
+Question 2: Explain the advantages of normalization in DBMS and how it eliminates anomalies. [10 Marks]
+- Definition of Normalization: 1 Mark
+- Explanation of 3 anomalies (Insert, Delete, Update) with example: 3 Marks
+- Overview of Normal Forms (1NF, 2NF, 3NF, BCNF): 3 Marks
+- Core Advantages (Redundancy reduction, consistency, query optimization): 3 Marks
+* Note for evaluators: Award marks strictly based on normalization concepts. General SQL statements or ER diagram discussions are out of scope and do not receive marks.

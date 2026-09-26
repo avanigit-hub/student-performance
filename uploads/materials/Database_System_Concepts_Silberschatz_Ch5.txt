@@ -1,0 +1,20 @@
+Chapter 5: Relational Database Design & Normalization
+
+1. Data Redundancy and Anomalies:
+- Insertion Anomaly: Inability to record certain facts without recording other unrelated facts.
+- Deletion Anomaly: Unintended loss of data when a record is deleted.
+- Update/Modification Anomaly: Inconsistency caused by modifying redundant copies of data in multiple places.
+
+2. Functional Dependencies:
+A functional dependency alpha -> beta holds on R if in any legal relation r(R), all pairs of tuples with the same alpha values also share the same beta values.
+
+3. Normal Forms:
+- 1NF (First Normal Form): All attribute domains are atomic.
+- 2NF: 1NF and no non-prime attribute is functionally dependent on a proper subset of any candidate key.
+- 3NF: 2NF and no non-prime attribute is transitively dependent on candidate keys.
+- BCNF (Boyce-Codd Normal Form): For every alpha -> beta, alpha is a superkey.
+
+4. Advantages of Normalization:
+- Minimizes redundant data and conserves storage space.
+- Eliminates insertion, update, and deletion anomalies.
+- Enhances referential integrity and data consistency.
